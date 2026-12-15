@@ -103,5 +103,5 @@ The nav **Order** button then sends people to Square. Online orders print on you
 
 - **Address:** Oasis Shopping Village, Shop 39/15 Temple Terrace, Palmerston City NT 0830 ([Google Maps](https://www.google.com/maps/search/?api=1&query=Oasis+Shopping+Village+Shop+39%2F15+Temple+Terrace+Palmerston+City+NT+0830))
 - **Hours:** 9:00 am – 3:00 pm, Monday to Sunday
-- **Phone:** 08 8992 7667
+- **Phone:** 0435 646 999
 - **Email:** khun9.group@gmail.com
